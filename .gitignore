@@ -205,3 +205,8 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+## Ignore checkpoints and temporary files created by various editors
+checkpoint*
+videomae-base-finetuned-ucf101-subset/
+UCF101*
